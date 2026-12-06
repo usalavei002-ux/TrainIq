@@ -1,0 +1,1 @@
+export type { CleanFood } from './isCleanFood.types'

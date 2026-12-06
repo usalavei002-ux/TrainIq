@@ -24,11 +24,12 @@
   },
   "include": [
     "next-env.d.ts",
+    "**/*.d.ts",
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "features/model/TrainingCounter.tsx"  ],
+, "src/features/calculate-workout/model/TrainingCounter.tsx", "src/entities/meal/constatnts/nutritionRules.ts"  ],
   "exclude": ["node_modules"]
 }

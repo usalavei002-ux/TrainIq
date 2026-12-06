@@ -1,0 +1,279 @@
+<svg
+  width="260"
+  height="240"
+  viewBox="0 20 260 205"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Shadow -->
+  <ellipse
+    cx="130"
+    cy="217"
+    rx="72"
+    ry="9"
+    fill="#E0E7FF"
+    opacity="0.7"
+  />
+
+  <!-- Decorative background shapes -->
+  <circle
+    cx="68"
+    cy="83"
+    r="18"
+    fill="#EEF2FF"
+  />
+
+  <circle
+    cx="193"
+    cy="72"
+    r="11"
+    fill="#E0E7FF"
+  />
+
+  <circle
+    cx="204"
+    cy="139"
+    r="7"
+    fill="#C7D2FE"
+  />
+
+  <!-- Small decorative sparkle -->
+  <path
+    d="
+      M57 125
+      L60 132
+      L67 135
+      L60 138
+      L57 145
+      L54 138
+      L47 135
+      L54 132Z
+    "
+    fill="#A5B4FC"
+  />
+
+  <!-- ================================= -->
+  <!-- DUMBBELL BEHIND                   -->
+  <!-- ================================= -->
+
+  <!-- Left weight -->
+  <rect
+    x="62"
+    y="103"
+    width="22"
+    height="54"
+    rx="8"
+    fill="#6366F1"
+  />
+
+  <rect
+    x="68"
+    y="96"
+    width="10"
+    height="68"
+    rx="5"
+    fill="#4F46E5"
+  />
+
+  <!-- Right weight -->
+  <rect
+    x="176"
+    y="103"
+    width="22"
+    height="54"
+    rx="8"
+    fill="#6366F1"
+  />
+
+  <rect
+    x="182"
+    y="96"
+    width="10"
+    height="68"
+    rx="5"
+    fill="#4F46E5"
+  />
+
+  <!-- Bar -->
+  <rect
+    x="77"
+    y="119"
+    width="106"
+    height="22"
+    rx="11"
+    fill="#818CF8"
+  />
+
+  <!-- Bar highlight -->
+  <rect
+    x="85"
+    y="124"
+    width="90"
+    height="5"
+    rx="2.5"
+    fill="#A5B4FC"
+    opacity="0.8"
+  />
+
+  <!-- ================================= -->
+  <!-- CENTRAL TRAINING BAG              -->
+  <!-- ================================= -->
+
+  <!-- Bag handle -->
+  <path
+    d="
+      M101 112
+      C101 91 112 80 130 80
+      C148 80 159 91 159 112
+    "
+    stroke="#4338CA"
+    stroke-width="9"
+    stroke-linecap="round"
+  />
+
+  <!-- Handle highlight -->
+  <path
+    d="
+      M110 106
+      C111 91 119 86 130 86
+      C141 86 149 91 150 106
+    "
+    stroke="#818CF8"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <!-- Main bag -->
+  <path
+    d="
+      M88 108
+      C88 101 94 96 101 96
+      H159
+      C166 96 172 101 172 108
+      L178 169
+      C179 180 170 188 159 188
+      H101
+      C90 188 81 180 82 169Z
+    "
+    fill="#4F46E5"
+  />
+
+  <!-- Bag front -->
+  <path
+    d="
+      M91 112
+      H169
+      L174 169
+      C175 177 168 182 159 182
+      H101
+      C92 182 85 177 86 169Z
+    "
+    fill="#6366F1"
+  />
+
+  <!-- Bag top seam -->
+  <path
+    d="
+      M91 112
+      C110 119 150 119 169 112
+    "
+    stroke="#818CF8"
+    stroke-width="4"
+    stroke-linecap="round"
+  />
+
+  <!-- Bag pocket -->
+  <rect
+    x="105"
+    y="143"
+    width="50"
+    height="27"
+    rx="8"
+    fill="#4338CA"
+  />
+
+  <!-- Pocket highlight -->
+  <path
+    d="
+      M112 149
+      H148
+    "
+    stroke="#818CF8"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+
+  <!-- Small dumbbell symbol on bag -->
+  <rect
+    x="119"
+    y="153"
+    width="22"
+    height="6"
+    rx="3"
+    fill="#A5B4FC"
+  />
+
+  <rect
+    x="116"
+    y="150"
+    width="5"
+    height="12"
+    rx="2"
+    fill="#A5B4FC"
+  />
+
+  <rect
+    x="139"
+    y="150"
+    width="5"
+    height="12"
+    rx="2"
+    fill="#A5B4FC"
+  />
+
+  <!-- Bag bottom shadow -->
+  <path
+    d="
+      M96 181
+      H164
+    "
+    stroke="#4338CA"
+    stroke-width="4"
+    stroke-linecap="round"
+    opacity="0.6"
+  />
+
+  <!-- ================================= -->
+  <!-- FOREGROUND DECORATION             -->
+  <!-- ================================= -->
+
+  <!-- Small circles -->
+  <circle
+    cx="72"
+    cy="174"
+    r="5"
+    fill="#818CF8"
+  />
+
+  <circle
+    cx="193"
+    cy="181"
+    r="5"
+    fill="#A5B4FC"
+  />
+
+  <!-- Sparkle -->
+  <path
+    d="
+      M202 101
+      L205 108
+      L212 111
+      L205 114
+      L202 121
+      L199 114
+      L192 111
+      L199 108Z
+    "
+    fill="#818CF8"
+  />
+</svg>

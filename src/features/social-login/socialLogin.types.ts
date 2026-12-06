@@ -1,0 +1,1 @@
+export type SocialLoginProviders = 'google' | 'telegram' | 'facebook' | 'credentials'

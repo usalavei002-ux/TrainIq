@@ -1,0 +1,1 @@
+export type { PeriodState } from './getRange.types'

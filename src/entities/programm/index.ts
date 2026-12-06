@@ -1,0 +1,1 @@
+export {default as programm} from './programm.json'

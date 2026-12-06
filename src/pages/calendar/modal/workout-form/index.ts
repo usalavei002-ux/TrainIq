@@ -1,0 +1,1 @@
+export { WorkoutSchema } from './WorkoutForm.scheme'
